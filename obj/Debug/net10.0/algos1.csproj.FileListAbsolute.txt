@@ -1,0 +1,14 @@
+/Users/nikaperevoshchikova/Downloads/algos1/bin/Debug/net10.0/algos1
+/Users/nikaperevoshchikova/Downloads/algos1/bin/Debug/net10.0/algos1.deps.json
+/Users/nikaperevoshchikova/Downloads/algos1/bin/Debug/net10.0/algos1.runtimeconfig.json
+/Users/nikaperevoshchikova/Downloads/algos1/bin/Debug/net10.0/algos1.dll
+/Users/nikaperevoshchikova/Downloads/algos1/bin/Debug/net10.0/algos1.pdb
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.AssemblyInfoInputs.cache
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.AssemblyInfo.cs
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.csproj.CoreCompileInputs.cache
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.dll
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/refint/algos1.dll
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.pdb
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/algos1.genruntimeconfig.cache
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net10.0/ref/algos1.dll

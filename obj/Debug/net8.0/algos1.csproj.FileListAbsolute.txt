@@ -1,0 +1,4 @@
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net8.0/algos1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net8.0/algos1.AssemblyInfoInputs.cache
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net8.0/algos1.AssemblyInfo.cs
+/Users/nikaperevoshchikova/Downloads/algos1/obj/Debug/net8.0/algos1.csproj.CoreCompileInputs.cache
