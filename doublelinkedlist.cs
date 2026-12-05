@@ -159,7 +159,7 @@ namespace DoubleLinkedList
             Node current = _head;
             while (current != null)
             {
-                if (current.Data.Equals(x))
+                if (System.Collections.Generic.EqualityComparer<T>.Default.Equals(current.Data, x))
                     return new Position(current);
                 current = current.Next;
             }

@@ -197,7 +197,7 @@ namespace CursorList
             int current = _head;
             while (current != -1)
             {
-                if (_storage[current].Data.Equals(x))
+                if (System.Collections.Generic.EqualityComparer<T>.Default.Equals(_storage[current].Data, x))
                     return new Position(current);
                 current = _storage[current].Next;
             }
